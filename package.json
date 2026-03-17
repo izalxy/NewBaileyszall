@@ -46,7 +46,7 @@
         "libphonenumber-js": "^1.10.20",
         "lodash": "^4.17.21",
         "libsignal": "github:tenka-san/libsignal-node",
-        "music-metadata": "^7.12.3",
+        "music-metadata": "^11.12.3",
         "node-cache": "^5.1.2",
         "node-fetch": "^2.6.1",
         "pino": "^7.0.0",
